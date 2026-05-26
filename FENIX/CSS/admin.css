@@ -1,0 +1,159 @@
+body{
+    /* background-image: url('../image/fon2.png') ; */
+    background-size: 2100px 2710px;
+    background-color: #ffe1c8b6;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 0;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 30px;
+    background-color: #cf5935;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+header img {
+    height: 50px;
+    width: auto;
+}
+
+
+header nav {
+    display: flex;
+    gap: 30px;
+    flex: 1;
+    justify-content: center;
+}
+
+header nav a {
+    text-decoration: none;
+    color: #e2e2e2;
+    font-weight: 500;
+    font-size: 22px;
+    transition: color 0.3s ease;
+}
+
+header nav a:hover {
+    color: #eb7028;
+}
+
+header button {
+    background-color: #eb7028;
+    color: white;
+    border: 1px solid #ffffff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+header button:hover {
+    background-color: #cf5935;
+}
+
+header button a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+
+
+h1{
+    text-align: center;
+    color: rgb(63, 63, 63);
+}
+
+.apps{
+    display: flex;
+    justify-content: center;
+}
+section {
+    width: 50%;
+    display: flex;
+    gap: 25px;
+    
+}
+
+.filter {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 2vh;
+}
+
+.filter a {
+    text-decoration: none;
+    background: #cf5935;
+    color: white;
+    padding: 12px 15px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: bold;
+    margin-right: 2vh;
+    margin-left: 2vh;
+}
+
+.filter a:hover {
+    background: #ffffff;
+    color: rgb(214, 121, 46);
+}
+
+section div {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+
+    max-width: 700px;
+}
+
+.h {
+    font-weight: bold;
+    margin-top: 15px;
+    color: #bc562b;
+}
+
+section div p {
+    margin: 5px 0;
+    font-size: 16px;
+}
+
+form {
+    margin-top: 25px;
+
+    display: flex;
+    gap: 15px;
+}
+form button {
+    border: none;
+    padding: 12px 22px;
+    border-radius: 10px;
+
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+button[name="+"] {
+    background: #4CAF50;
+    color: white;
+}
+button[name="+"]:hover {
+    background: #27692a;
+}
+
+button[name="-"] {
+    background: #e53935;
+    color: white;
+}
+button[name="-"]:hover {
+    background: #8f2323;
+}

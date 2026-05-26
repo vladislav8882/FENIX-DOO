@@ -1,0 +1,287 @@
+body{
+    background-color: #f5f5f5;
+    margin: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 30px;
+    background-color: #cf5935;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+header img {
+    height: 50px;
+    width: auto;
+}
+
+
+header nav {
+    display: flex;
+    gap: 30px;
+    flex: 1;
+    justify-content: center;
+}
+
+header nav a {
+    text-decoration: none;
+    color: #e2e2e2;
+    font-weight: 500;
+    font-size: 22px;
+    transition: color 0.3s ease;
+}
+
+header nav a:hover {
+    color: #eb7028;
+}
+
+header button {
+    background-color: #eb7028;
+    color: white;
+    border: 1px solid #ffffff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+header button:hover {
+    background-color: #cf5935;
+}
+
+header button a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+
+
+footer {
+    padding: 40px 60px;
+    background-color: #E28534;
+    color: #ffffff;
+}
+
+.foot {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    max-width: 1400px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+.columns {
+    display: flex;
+    gap: 80px;
+    align-items: flex-start;
+}
+
+.column1,
+.column2,
+.column3 {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+footer a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+.columns2 {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.col {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: right;
+    font-size: 18px;
+}
+
+.foot-icons img {
+    width: 48px;
+    height: auto;
+}
+
+@media (max-width: 900px) {
+    .foot {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .columns {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 40px;
+        width: 100%;
+    }
+
+    .columns2 {
+        justify-content: center;
+        width: 100%;
+    }
+
+    .col {
+        text-align: center;
+    }
+}
+
+/* MAIN CONTENT STYLES */
+
+.main-content {
+    padding: 60px 40px;
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.section {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin: 0 auto 80px;
+    width: 70%;
+    max-width: 1200px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.section-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.section-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.section-text {
+    flex: 0 0 60%;
+}
+
+.section h1,
+.section h2 {
+    color: #cf5935;
+    margin-bottom: 20px;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.section h1 {
+    font-size: 36px;
+}
+
+.section p {
+    color: #333;
+    line-height: 1.8;
+    font-size: 26px;
+}
+
+/* Чередующиеся блоки - картинка слева/справа */
+.section-2,
+.section-5,
+.section-7,
+.section-9,
+.section-11 {
+    flex-direction: row-reverse;
+}
+
+/* Девиз - центрированный блок без картинки */
+.deviz {
+    flex-direction: column;
+    text-align: center;
+    background: linear-gradient(135deg, #cf5935 0%, #eb7028 100%);
+    color: white;
+    gap: 0;
+}
+
+.deviz h2 {
+    color: white;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.deviz-text {
+    color: white;
+    font-size: 24px;
+    font-style: italic;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* Адаптивность для мобильных устройств */
+@media (max-width: 768px) {
+    .main-content {
+        padding: 30px 20px;
+    }
+
+    .section {
+        flex-direction: column;
+        margin-bottom: 40px;
+        padding: 30px 20px;
+        gap: 20px;
+    }
+
+    .section-2,
+    .section-5,
+    .section-7,
+    .section-9,
+    .section-11 {
+        flex-direction: column;
+    }
+
+    .section-image,
+    .section-text {
+        flex: 0 0 auto;
+        width: 100%;
+    }
+
+    .section h1,
+    .section h2 {
+        font-size: 24px;
+    }
+
+    .section h1 {
+        font-size: 28px;
+    }
+
+    .section p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .deviz {
+        padding: 40px 20px;
+    }
+
+    .deviz h2 {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+    .deviz-text {
+        font-size: 20px;
+    }
+}

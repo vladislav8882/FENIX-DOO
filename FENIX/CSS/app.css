@@ -1,0 +1,219 @@
+body{
+    background-image: url('../image/fon2.png') ;
+    background-size: 2100px 2710px;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 0;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 30px;
+    background-color: #cf5935;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+header img {
+    height: 50px;
+    width: auto;
+}
+
+
+header nav {
+    display: flex;
+    gap: 30px;
+    flex: 1;
+    justify-content: center;
+}
+
+header nav a {
+    text-decoration: none;
+    color: #e2e2e2;
+    font-weight: 500;
+    font-size: 22px;
+    transition: color 0.3s ease;
+}
+
+header nav a:hover {
+    color: #eb7028;
+}
+
+header button {
+    background-color: #eb7028;
+    color: white;
+    border: 1px solid #ffffff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+header button:hover {
+    background-color: #cf5935;
+}
+
+header button a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+
+h1{
+    display: flex;
+    justify-content: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-top: 6vh;
+}
+.position-form{
+    display: flex;
+    justify-content: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-bottom: 4vh;
+}
+
+.form-app{
+    width: 60vh;
+    height: 80vh;
+    background-color: #f0f0f094;
+    padding: 6vh;
+    padding-top: 8vh;
+    border: solid 2px rgba(209, 111, 20, 0.692);
+    display: flex;
+    align-items: center;
+}
+.field{
+    display: flex;
+    flex-direction: column;
+    font-size: 22px;
+    margin-bottom: 1vh;
+
+}
+.field label{
+    margin-bottom: 0.4rem;
+    color: #2c3e50;
+    font-size: 1.8vh;
+    display: flex;
+    align-items: center;
+}
+.field input{
+    padding: 1vh;
+    border-radius: 12px;
+    
+    font-size: large;
+}
+
+.field2{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 2vh;
+    margin-top: 3vh;
+}
+.field2 label{
+    margin-bottom: 0.4rem;
+    color: #2c3e50;
+    font-size: 1.8vh;
+    display: flex;
+    align-items: center;
+}
+
+.radio-group input{
+    width: 1.6vh;
+    height: 1.6vh;
+    margin-right: 0.5vh;
+}
+.radio-group span{
+    padding-top: 0.38vh;
+}
+.field3 input{
+    width: 1.6vh;
+    height: 1.6vh;
+    margin-right: 0.5vh;
+}
+.go{
+    display: flex;
+    justify-content: center;
+}
+.go button{
+    padding: 1vh 4vh 1vh 4vh;
+    border: solid 1px rgb(218, 110, 22);
+    background-color: white;
+    font-size: large;
+    margin-top: 3vh;
+    margin-bottom: 3vh;
+
+}
+.go button:hover{
+    border: solid 1px white;
+    background-color: rgb(218, 110, 22);
+    color: white;
+}
+.aftergo{
+    font-size: 1.9vh;
+    font-weight: 800;
+
+}
+
+footer {
+    padding: 40px 60px;
+    background-color: #E28534;
+    color: #ffffff;
+}
+
+.foot {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    max-width: 1400px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+.columns {
+    display: flex;
+    gap: 80px;
+    align-items: flex-start;
+}
+
+.column1,
+.column2,
+.column3 {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+footer a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+.columns2 {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.col {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: right;
+    font-size: 18px;
+}
+
+.foot-icons img {
+    width: 48px;
+    height: auto;
+}
